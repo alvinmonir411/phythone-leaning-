@@ -47,6 +47,19 @@ c=7
 
 # find maximum value/
 # maximumnum= max(a,b,c)
-result = abs(a)
+# result = abs(a)
 
-print(result)
+# print(result)
+
+# learn if else
+
+# age = int(input('type your age to go deeper : '))
+
+# if age >= 18: 
+#   print(f' wow you are {age} now you can enter')
+# else : print(f'sorry you are only {age} ,we accept only 18+')
+#or 
+
+# usertemp = int(input('enter your temp: '))
+# is_raining = input('enter is Rainging : ')
+

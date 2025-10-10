@@ -32,34 +32,73 @@
 #   num = int(input('enter your number 1-10: '))
 # print(f'you num is {num}')    
 
-princple = 0
-rate= 0
-time= 0
-while princple <= 0:
-  princple = float(input('enter your priceple amount: '))
-  if princple <=0 :
-    print('princeple cant be less then or equla 0 ')
-while rate < 0:
-  rate = float(input('enter the rate of interest: '))
-  if rate < 0:
-    print('interest rate cant be lestthan or equal 0')
-while time <=0:
-  time= float(input('type how many years: '))
-  if time <=0:
-    print('time cant be lestthan or equal 0')
+# princple = 0
+# rate= 0
+# time= 0
+# while princple <= 0:
+#   princple = float(input('enter your priceple amount: '))
+#   if princple <=0 :
+#     print('princeple cant be less then or equla 0 ')
+# while rate < 0:
+#   rate = float(input('enter the rate of interest: '))
+#   if rate < 0:
+#     print('interest rate cant be lestthan or equal 0')
+# while time <=0:
+#   time= float(input('type how many years: '))
+#   if time <=0:
+#     print('time cant be lestthan or equal 0')
           
-result = princple * pow((1 + rate /100), time)
+# result = princple * pow((1 + rate /100), time)
 
-print(f'you amount is: {princple} & time is : {time} so you blance is : {result: .2f}')
-
-
+# print(f'you amount is: {princple} & time is : {time} so you blance is : {result: .2f}')
 
 
 
+# creditcard= '766-444-43424-444'
+
+# for card in creditcard:
+#   print(card)
+
+# for x in range(1,11):
+#   if x == 5:
+#    continue
+#   elif x == 8:
+#    break 
+# import time 
+# times = int(input('enter a number: '))
+
+# for x in range(times , 0, -1):
+#   secend = x % 60
+#   print(f'00:00:{secend:02}')
+#   time.sleep(1)
 
 
+# If n is odd, print Weird
+# If n is even and in the inclusive range of 2 to 5, print Not Weird
+# If n is even and in the inclusive range of 6 to 20, print Weird
+# If n is even and greater than 20, print Not Weird
 
 
+# n= 21
 
+# if not n % 2 == 0:
+#  print('Weird')   
+# elif n % 2 == 0 and n >= 2 and n <=5:
+#  print('Not Weird')  
+# elif n % 2 == 0 and n >=6 and n <= 20:
+#  print('Weird')       
+# else:
+#  print('Weird')   
+# n = 5
+# for n in range( 1 , n):
+#     print(n *n)
 
+# x = int(input('enter how many rows: '))
+# y = int(input('enter how many column: '))
+# # symble = int(input('enter how many symble: '))
+     
+# for x in range(x):
+#   for y in range(y):
+#     print(y)
 
+       
